@@ -2,9 +2,9 @@
 
 A full-stack bookmark manager built as a take-home assessment for Abstrabit Technologies. Save, organize, and manage bookmarks with real-time sync across tabs all behind Google authentication.
 
-**Live URL:** https://smart-bookmark-gamma-flax.vercel.app/  
-**GitHub:** https://github.com/ashish12501/smart-bookmark
-
+**Live URL:** https://your-app.vercel.app  
+**GitHub:** https://github.com/ashish12501/smart-bookmark  
+**Video Walkthrough:** https://www.loom.com/share/b71763a73ec6469c94f81c29ff71326c
 ---
 
 ## Screenshots
