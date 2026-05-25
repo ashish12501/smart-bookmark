@@ -9,8 +9,6 @@ import {
   Sparkles,
   Code2,
   ExternalLink,
-  Github,
-  Linkedin,
   Cpu,
 } from "lucide-react";
 
@@ -28,7 +26,7 @@ export default function AboutPage() {
           <img
             src="/ashish.png"
             alt="Ashish Kumar Yadav"
-            className="w-14 h-14 rounded-2xl object-cover flex-shrink-0 shadow-lg"
+            className="w-14 h-14 rounded-2xl object-cover shrink-0 shadow-lg"
           />
 
           <div>
@@ -121,7 +119,7 @@ export default function AboutPage() {
           ].map(({ icon: Icon, color, bg, text }, i) => (
             <div key={i} className="flex items-start gap-3">
               <div
-                className={`w-9 h-9 ${bg} rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5`}
+                className={`w-9 h-9 ${bg} rounded-xl flex items-center justify-center shrink-0 mt-0.5`}
               >
                 <Icon className={`w-4 h-4 ${color}`} />
               </div>
@@ -152,7 +150,7 @@ export default function AboutPage() {
             "Strong curiosity for AI-powered products and excited about building intelligent systems that solve real-world problems.",
           ].map((text, i) => (
             <div key={i} className="flex items-start gap-3">
-              <div className="w-9 h-9 bg-[#1A1A24] border border-[#242438] rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+              <div className="w-9 h-9 bg-[#1A1A24] border border-[#242438] rounded-xl flex items-center justify-center shrink-0 mt-0.5">
                 <Cpu className="w-4 h-4 text-[#8B5CF6]" />
               </div>
 

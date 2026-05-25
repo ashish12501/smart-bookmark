@@ -67,7 +67,7 @@ export default function CollectionsView() {
                         {bookmark.url}
                       </p>
                     </div>
-                    <ExternalLink className="w-4 h-4 text-[#55556A] group-hover:text-[#6366F1] transition-colors flex-shrink-0" />
+                    <ExternalLink className="w-4 h-4 text-[#55556A] group-hover:text-[#6366F1] transition-colors shrink-0" />
                   </a>
                 ))}
               </div>

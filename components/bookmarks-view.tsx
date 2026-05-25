@@ -173,7 +173,7 @@ export default function BookmarksView({ view = "all" }: Props) {
             {showProfile && (
               <div className="absolute right-0 top-12 z-10 w-64 rounded-2xl border border-[#1F1F2E] bg-[#0F0F18] p-4 shadow-[0_18px_46px_rgba(0,0,0,0.55)]">
                 <div className="flex items-center gap-3 pb-3 border-b border-[#1F1F2E]">
-                  <div className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-full bg-gradient-to-br from-[#6366F1] to-[#8B5CF6] text-sm font-semibold text-white">
+                  <div className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-full bg-linear-to-br from-[#6366F1] to-[#8B5CF6] text-sm font-semibold text-white">
                     {userAvatar ? (
                       <img
                         src={userAvatar}
@@ -291,10 +291,10 @@ function BookmarkCard({
 
   return (
     <>
-      <div className="group relative flex w-full max-w-[320px] flex-col overflow-hidden rounded-2xl border border-[#1E1E2E] bg-gradient-to-b from-[#13131D] to-[#0B0B12] shadow-[0_14px_32px_rgba(0,0,0,0.4)] transition-all duration-200 hover:-translate-y-[5px] hover:border-[#2C2C3A] hover:shadow-[0_18px_40px_rgba(0,0,0,0.48)]">
+      <div className="group relative flex w-full max-w-[320px] flex-col overflow-hidden rounded-2xl border border-[#1E1E2E] bg-linear-to-b from-[#13131D] to-[#0B0B12] shadow-[0_14px_32px_rgba(0,0,0,0.4)] transition-all duration-200 hover:-translate-y-[5px] hover:border-[#2C2C3A] hover:shadow-[0_18px_40px_rgba(0,0,0,0.48)]">
         <div className="relative h-32 w-full overflow-hidden bg-[#11111A]">
           <div
-            className={`absolute inset-0 bg-gradient-to-br ${getGradient(bookmark.id)}`}
+            className={`absolute inset-0 bg-linear-to-br ${getGradient(bookmark.id)}`}
           />
           {bookmark.og_image && (
             <img
@@ -306,7 +306,7 @@ function BookmarkCard({
               }}
             />
           )}
-          <div className="absolute inset-x-0 bottom-0 h-[72px] bg-gradient-to-t from-[#0C0C14] via-[#0C0C14]/70 to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-[72px] bg-linear-to-t from-[#0C0C14] via-[#0C0C14]/70 to-transparent" />
 
           <div className="absolute left-3 top-3 flex items-center gap-2">
             <span className="rounded-full border border-white/10 bg-black/50 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.08em] text-[#F1F1FF] backdrop-blur-sm">
@@ -371,8 +371,8 @@ function BookmarkCard({
                 >
                   {bookmark.domain || bookmark.url}
                 </span>
-                <span className="h-1 w-1 rounded-full bg-[#2F2F44] flex-shrink-0" />
-                <span className="flex-shrink-0 min-w-[44px] text-right">
+                <span className="h-1 w-1 rounded-full bg-[#2F2F44] shrink-0" />
+                <span className="shrink-0 min-w-[44px] text-right">
                   {timeLabel}
                 </span>
               </div>

@@ -138,7 +138,7 @@ export default function Sidebar({ user }: { user: UserData }) {
         <div className="flex items-center gap-3 px-2 mb-2">
           {avatarValid ? (
             <img
-              src={avatarUrl}
+              src={avatarUrl || undefined}
               alt={user.full_name || user.email || "User"}
               className="w-8 h-8 rounded-full shrink-0"
               onError={() => setAvatarValid(false)}

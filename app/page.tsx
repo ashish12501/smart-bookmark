@@ -13,8 +13,8 @@ export default async function Home() {
 
   return (
     <main className="relative isolate min-h-screen overflow-hidden bg-[#0a0918] text-white">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,#16142a_1px,transparent_0)] [background-size:42px_42px] opacity-40" />
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/8 via-transparent to-transparent" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,#16142a_1px,transparent_0)] bg-size-[42px_42px] opacity-40" />
+      <div className="pointer-events-none absolute inset-0 bg-linear-to-b from-white/8 via-transparent to-transparent" />
 
       <div className="relative z-10 mx-auto flex min-h-screen max-w-6xl flex-col px-6">
         <header className="flex items-center justify-between py-8">

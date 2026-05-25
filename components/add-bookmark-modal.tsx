@@ -66,7 +66,6 @@ export default function AddBookmarkModal({
         titleRef.current?.select();
       });
     } catch {
-      // Silent fail — user can type title manually
     } finally {
       setFetching(false);
     }
@@ -137,7 +136,6 @@ export default function AddBookmarkModal({
       return;
     }
 
-    // Close modal — realtime will add it to the list automatically
     onClose();
   }
 
